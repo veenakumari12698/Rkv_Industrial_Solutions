@@ -5,19 +5,28 @@ import { useState } from "react";
 
 const services = [
   ["MRO – Global Sourcing", "mro-global-sourcing"],
-  ["CAPEX – Material Supply", "capex-material-supply"],
-  ["Procurement Consulting", "procurement-consulting"],
-  ["Installation & Maintenance", "installation-commissioning-maintenance-repair"],
-  ["Procurement Audit", "procurement-audit"],
-  ["Internal Audit", "internal-audit"],
-  //  ["Digital Marketing", "digital-marketing"],
- // ["Graphic Design", "graphic-design"],
 
-  // NEW SERVICES
-  ["Mechanical Design / 3D CAD Service", "mechanical-design-3d-cad-service"],
-  ["All Mechanical Work", "all-mechanical-work"],
-  ["Safety & Industrial Equipment Supply", "safety-industrial-equipment-supply"],
+  ["CAPEX – Industrial Equipment Supply", "capex-material-supply"],
+
+  ["Procurement Consulting – CAPEX & OPEX", "procurement-consulting"],
+
+  ["Installation & Maintenance Services", "installation-commissioning-maintenance-repair"],
+
+  ["Procurement Audit", "procurement-audit"],
+
+  ["Internal Audit", "internal-audit"],
+
+  ["Electrical Equipment Supply & Services", "electrical-equipment-supply-services"],
+
+  ["Civil Construction Work", "civil-construction-work"],
+
+  ["Fire & Safety Equipment Supply & Services", "safety-industrial-equipment-supply"],
+
+  ["Mechanical Design & 3D CAD Services", "mechanical-design-3d-cad-service"],
+
+  ["All Types of Mechanical Works", "all-mechanical-work"],
 ];
+
 
 const products = [
   ["MRO Products", "mro-products"],
